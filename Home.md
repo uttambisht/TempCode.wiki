@@ -4,5 +4,6 @@ these simple codes you can use to gain a basic understanding of Python libraries
 
 Note:- Most of the Codes here will be Automotive Application oriented.
 
+Disclaimer:- This Page is created for Fun Learning.
 Thanks 
 Uttam Singh Bisht
